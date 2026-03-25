@@ -1,0 +1,140 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\temp\\temp\\HotelBooking\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B2A3C4D5-6E7F-8901-ABCD-EF1234567890}|HotelBooking.Web\\HotelBooking.Web.csproj|d:\\temp\\temp\\hotelbooking\\hotelbooking.web\\wwwroot\\admin\\payments.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B2A3C4D5-6E7F-8901-ABCD-EF1234567890}|HotelBooking.Web\\HotelBooking.Web.csproj|solutionrelative:hotelbooking.web\\wwwroot\\admin\\payments.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{479D11B4-7C45-83BF-EA6A-B691BE0E2E2C}|HotelBooking.API\\HotelBooking.API.csproj|d:\\temp\\temp\\hotelbooking\\hotelbooking.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{479D11B4-7C45-83BF-EA6A-B691BE0E2E2C}|HotelBooking.API\\HotelBooking.API.csproj|solutionrelative:hotelbooking.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{479D11B4-7C45-83BF-EA6A-B691BE0E2E2C}|HotelBooking.API\\HotelBooking.API.csproj|d:\\temp\\temp\\hotelbooking\\hotelbooking.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{479D11B4-7C45-83BF-EA6A-B691BE0E2E2C}|HotelBooking.API\\HotelBooking.API.csproj|solutionrelative:hotelbooking.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{479D11B4-7C45-83BF-EA6A-B691BE0E2E2C}|HotelBooking.API\\HotelBooking.API.csproj|d:\\temp\\temp\\hotelbooking\\hotelbooking.api\\controllers\\hotelscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{479D11B4-7C45-83BF-EA6A-B691BE0E2E2C}|HotelBooking.API\\HotelBooking.API.csproj|solutionrelative:hotelbooking.api\\controllers\\hotelscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{479D11B4-7C45-83BF-EA6A-B691BE0E2E2C}|HotelBooking.API\\HotelBooking.API.csproj|d:\\temp\\temp\\hotelbooking\\hotelbooking.api\\controllers\\imagecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{479D11B4-7C45-83BF-EA6A-B691BE0E2E2C}|HotelBooking.API\\HotelBooking.API.csproj|solutionrelative:hotelbooking.api\\controllers\\imagecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2A3C4D5-6E7F-8901-ABCD-EF1234567890}|HotelBooking.Web\\HotelBooking.Web.csproj|d:\\temp\\temp\\hotelbooking\\hotelbooking.web\\wwwroot\\js\\home.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{B2A3C4D5-6E7F-8901-ABCD-EF1234567890}|HotelBooking.Web\\HotelBooking.Web.csproj|solutionrelative:hotelbooking.web\\wwwroot\\js\\home.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{479D11B4-7C45-83BF-EA6A-B691BE0E2E2C}|HotelBooking.API\\HotelBooking.API.csproj|d:\\temp\\temp\\hotelbooking\\hotelbooking.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{479D11B4-7C45-83BF-EA6A-B691BE0E2E2C}|HotelBooking.API\\HotelBooking.API.csproj|solutionrelative:hotelbooking.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "payments.html",
+              "DocumentMoniker": "D:\\temp\\temp\\HotelBooking\\HotelBooking.Web\\wwwroot\\admin\\payments.html",
+              "RelativeDocumentMoniker": "HotelBooking.Web\\wwwroot\\admin\\payments.html",
+              "ToolTip": "D:\\temp\\temp\\HotelBooking\\HotelBooking.Web\\wwwroot\\admin\\payments.html",
+              "RelativeToolTip": "HotelBooking.Web\\wwwroot\\admin\\payments.html",
+              "ViewState": "AgIAABAAAAAAAAAAAAAiwCQAAAChAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-03-24T09:32:16.693Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\temp\\temp\\HotelBooking\\HotelBooking.API\\appsettings.json",
+              "RelativeDocumentMoniker": "HotelBooking.API\\appsettings.json",
+              "ToolTip": "D:\\temp\\temp\\HotelBooking\\HotelBooking.API\\appsettings.json",
+              "RelativeToolTip": "HotelBooking.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-24T09:23:07.063Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\temp\\temp\\HotelBooking\\HotelBooking.API\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "HotelBooking.API\\Properties\\launchSettings.json",
+              "ToolTip": "D:\\temp\\temp\\HotelBooking\\HotelBooking.API\\Properties\\launchSettings.json",
+              "RelativeToolTip": "HotelBooking.API\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-24T09:23:00.381Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "HotelsController.cs",
+              "DocumentMoniker": "D:\\temp\\temp\\HotelBooking\\HotelBooking.API\\Controllers\\HotelsController.cs",
+              "RelativeDocumentMoniker": "HotelBooking.API\\Controllers\\HotelsController.cs",
+              "ToolTip": "D:\\temp\\temp\\HotelBooking\\HotelBooking.API\\Controllers\\HotelsController.cs",
+              "RelativeToolTip": "HotelBooking.API\\Controllers\\HotelsController.cs",
+              "ViewState": "AgIAAIMAAAAAAAAAAAAAwJIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T08:48:04.392Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ImageController.cs",
+              "DocumentMoniker": "D:\\temp\\temp\\HotelBooking\\HotelBooking.API\\Controllers\\ImageController.cs",
+              "RelativeDocumentMoniker": "HotelBooking.API\\Controllers\\ImageController.cs",
+              "ToolTip": "D:\\temp\\temp\\HotelBooking\\HotelBooking.API\\Controllers\\ImageController.cs",
+              "RelativeToolTip": "HotelBooking.API\\Controllers\\ImageController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T08:48:03.919Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "home.js",
+              "DocumentMoniker": "D:\\temp\\temp\\HotelBooking\\HotelBooking.Web\\wwwroot\\js\\home.js",
+              "RelativeDocumentMoniker": "HotelBooking.Web\\wwwroot\\js\\home.js",
+              "ToolTip": "D:\\temp\\temp\\HotelBooking\\HotelBooking.Web\\wwwroot\\js\\home.js",
+              "RelativeToolTip": "HotelBooking.Web\\wwwroot\\js\\home.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-03-22T08:47:21.134Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\temp\\temp\\HotelBooking\\HotelBooking.API\\Program.cs",
+              "RelativeDocumentMoniker": "HotelBooking.API\\Program.cs",
+              "ToolTip": "D:\\temp\\temp\\HotelBooking\\HotelBooking.API\\Program.cs",
+              "RelativeToolTip": "HotelBooking.API\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-20T15:04:02.502Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

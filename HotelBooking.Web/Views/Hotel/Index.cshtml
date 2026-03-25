@@ -1,0 +1,38 @@
+@{
+    ViewData["Title"] = "Danh sách khách sạn";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<section class="py-5">
+    <div class="container">
+        <h2 class="mb-4">Danh sách khách sạn</h2>
+        <div id="alertMessage"></div>
+        <div class="row mb-4">
+            <div class="col-md-6">
+                <input type="text" class="form-control" id="searchInput" placeholder="Tìm kiếm khách sạn..." />
+            </div>
+            <div class="col-md-3">
+                <select class="form-select" id="locationFilter">
+                    <option value="">Tất cả địa điểm</option>
+                </select>
+            </div>
+            <div class="col-md-3">
+                <select class="form-select" id="priceFilter">
+                    <option value="">Tất cả mức giá</option>
+                    <option value="0-1000000">Dưới 1 triệu</option>
+                    <option value="1000000-2000000">1 - 2 triệu</option>
+                    <option value="2000000-5000000">2 - 5 triệu</option>
+                    <option value="5000000-999999999">Trên 5 triệu</option>
+                </select>
+            </div>
+        </div>
+        <div class="row" id="hotelsList"></div>
+        <nav aria-label="Page navigation" class="mt-4">
+            <ul class="pagination justify-content-center" id="pagination"></ul>
+        </nav>
+    </div>
+</section>
+
+@section Scripts {
+    <script src="~/js/hotel.js" asp-append-version="true"></script>
+}

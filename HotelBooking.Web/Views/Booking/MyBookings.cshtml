@@ -1,0 +1,71 @@
+@{
+    ViewData["Title"] = "Đơn đặt phòng của tôi";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+<div class="container mt-4">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <h2><i class="bi bi-calendar-check"></i> Đơn đặt phòng của tôi</h2>
+    </div>
+    <div id="alertMessage"></div>
+    <div class="row mb-3">
+        <div class="col-md-4">
+            <select class="form-select" id="statusFilter">
+                <option value="">Tất cả trạng thái</option>
+                <option value="Pending">Chờ xác nhận</option>
+                <option value="Confirmed">Đã xác nhận</option>
+                <option value="Waiting Payment">Chờ thanh toán</option>
+                <option value="Cancelled">Đã hủy</option>
+                <option value="Completed">Hoàn thành</option>
+            </select>
+        </div>
+        <div class="col-md-4">
+            <input type="date" class="form-control" id="dateFilter" />
+        </div>
+    </div>
+    <div id="bookingsList"></div>
+    <div id="emptyState" class="text-center py-5" style="display:none">
+        <i class="bi bi-calendar-x display-1 text-muted"></i>
+        <h4 class="mt-3">Chưa có đặt phòng nào</h4>
+        <a asp-controller="Hotel" asp-action="Index" class="btn btn-primary mt-2">Tìm khách sạn</a>
+    </div>
+</div>
+
+<div class="modal fade" id="paymentModal" tabindex="-1">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title"><i class="bi bi-credit-card"></i> Thanh toán đặt phòng</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+                <div id="paymentInfo" class="mb-3"></div>
+                <form id="paymentForm">
+                    <div class="mb-3">
+                        <label class="form-label">Số tiền thanh toán (VNĐ)</label>
+                        <input type="number" class="form-control" id="paymentAmount" min="1000" step="1000" required />
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">Phương thức thanh toán</label>
+                        <select class="form-select" id="paymentMethod" required>
+                            <option value="">Chọn phương thức</option>
+                            <option value="Cash">Tiền mặt</option>
+                            <option value="Credit Card">Thẻ tín dụng</option>
+                            <option value="Bank Transfer">Chuyển khoản ngân hàng</option>
+                            <option value="E-Wallet">Ví điện tử</option>
+                        </select>
+                    </div>
+                </form>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Hủy</button>
+                <button type="button" class="btn btn-success" onclick="submitPayment()">
+                    <i class="bi bi-check-circle"></i> Xác nhận thanh toán
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script src="~/js/my-bookings.js" asp-append-version="true"></script>
+}

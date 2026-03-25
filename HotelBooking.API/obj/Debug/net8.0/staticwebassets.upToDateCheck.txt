@@ -1,0 +1,6 @@
+wwwroot\uploads\hotels\5_9a7c7524-fffa-41f2-a611-9e6a2e6f2249.png
+wwwroot\uploads\temp\hotel-placeholder.jpg
+wwwroot\uploads\hotels\8_6b26e6e3-88ad-478c-abe5-8a7ab746b139.png
+wwwroot\uploads\hotels\8_1de8d274-1e45-4937-a41f-fa6a9eef6b37.png
+wwwroot\uploads\hotels\8_54849a6a-40a9-445a-bd95-a9d250eb2777.png
+wwwroot\uploads\hotels\8_6aa9f772-9456-4c66-b0ac-5af3b779d7f4.png

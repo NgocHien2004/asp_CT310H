@@ -1,0 +1,54 @@
+@{
+    ViewData["Title"] = "Lịch sử thanh toán";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+<div class="container mt-4">
+    <h2><i class="bi bi-credit-card"></i> Lịch sử thanh toán</h2>
+    <div id="alertMessage"></div>
+    <div class="row mb-3">
+        <div class="col-md-4">
+            <select class="form-select" id="paymentMethodFilter">
+                <option value="">Tất cả phương thức</option>
+                <option value="Cash">Tiền mặt</option>
+                <option value="Credit Card">Thẻ tín dụng</option>
+                <option value="Bank Transfer">Chuyển khoản</option>
+                <option value="E-Wallet">Ví điện tử</option>
+            </select>
+        </div>
+        <div class="col-md-4"><input type="date" class="form-control" id="dateFromFilter" /></div>
+        <div class="col-md-4"><input type="date" class="form-control" id="dateToFilter" /></div>
+    </div>
+    <div class="row mb-4">
+        <div class="col-md-3">
+            <div class="card bg-primary text-white"><div class="card-body"><h6>Tổng thanh toán</h6><h4 id="totalPayments">0 VND</h4></div></div>
+        </div>
+        <div class="col-md-3">
+            <div class="card bg-success text-white"><div class="card-body"><h6>Số giao dịch</h6><h4 id="totalTransactions">0</h4></div></div>
+        </div>
+        <div class="col-md-3">
+            <div class="card bg-info text-white"><div class="card-body"><h6>Tháng này</h6><h4 id="thisMonthPayments">0 VND</h4></div></div>
+        </div>
+        <div class="col-md-3">
+            <div class="card bg-warning text-white"><div class="card-body"><h6>Trung bình</h6><h4 id="averagePayment">0 VND</h4></div></div>
+        </div>
+    </div>
+    <div class="card">
+        <div class="card-header"><h5>Danh sách thanh toán</h5></div>
+        <div class="card-body">
+            <div class="table-responsive">
+                <table class="table table-hover">
+                    <thead>
+                        <tr><th>Mã TT</th><th>Mã ĐP</th><th>Khách sạn</th><th>Số tiền</th><th>Phương thức</th><th>Ngày TT</th><th>Thao tác</th></tr>
+                    </thead>
+                    <tbody id="paymentsTableBody"></tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+    <div id="emptyState" class="text-center py-5" style="display:none">
+        <h4 class="mt-3 text-muted">Chưa có thanh toán nào</h4>
+    </div>
+</div>
+@section Scripts {
+    <script src="~/js/payment-history.js" asp-append-version="true"></script>
+}

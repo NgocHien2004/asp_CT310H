@@ -1,0 +1,34 @@
+@{
+    ViewData["Title"] = "Trang chủ";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<section class="hero-section">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8">
+                <h1 class="display-4 fw-bold mb-4">Tìm khách sạn hoàn hảo cho chuyến đi của bạn</h1>
+                <p class="lead mb-4">Khám phá hàng ngàn khách sạn tốt nhất với giá cả phải chăng</p>
+                <a asp-controller="Hotel" asp-action="Index" class="btn btn-light btn-lg">
+                    <i class="fas fa-search"></i> Tìm khách sạn ngay
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="py-5">
+    <div class="container">
+        <h2 class="text-center mb-5">Khách sạn nổi bật</h2>
+        <div id="loadingIndicator" class="text-center py-4">
+            <div class="spinner-border text-primary" role="status">
+                <span class="visually-hidden">Đang tải...</span>
+            </div>
+        </div>
+        <div class="row" id="featuredHotels"></div>
+    </div>
+</section>
+
+@section Scripts {
+    <script src="~/js/home.js" asp-append-version="true"></script>
+}

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đơn đặt phòng của tôi - Hotel Booking</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.7.2/font/bootstrap-icons.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="/assets/css/style.css" rel="stylesheet">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-modern">
+  <div class="container">
+    <a class="navbar-brand" href="/index.html"><i class="fas fa-hotel me-2"></i>Hotel Booking</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" style="border:1px solid rgba(255,255,255,0.3)"><span class="navbar-toggler-icon" style="background-image:url('data:image/svg+xml,%3csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 30 30%27%3e%3cpath stroke=%27rgba%28255, 255, 255, 0.8%29%27 stroke-linecap=%27round%27 stroke-miterlimit=%2710%27 stroke-width=%272%27 d=%27M4 7h22M4 15h22M4 23h22%27/%3e%3c/svg%3e')"></span></button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav me-auto">
+        <li class="nav-item"><a class="nav-link" href="/index.html">Trang chủ</a></li>
+        <li class="nav-item"><a class="nav-link" href="/hotels.html">Khách sạn</a></li>
+        <li class="nav-item" id="bookingsMenu" style="display:none"><a class="nav-link active" href="/my-bookings.html">Đơn đặt phòng</a></li>
+        <li class="nav-item" id="paymentHistoryMenu" style="display:none"><a class="nav-link" href="/payment-history.html">Lịch sử thanh toán</a></li>
+      </ul>
+      <ul class="navbar-nav">
+        <li class="nav-item" id="adminMenu" style="display:none"><a class="nav-link admin-badge" href="/admin/hotels.html"><i class="fas fa-cog me-1"></i>Quản lý</a></li>
+        <li class="nav-item" id="loginMenu"><a class="nav-link" href="/login.html"><i class="fas fa-sign-in-alt me-1"></i>Đăng nhập</a></li>
+        <li class="nav-item" id="userMenu" style="display:none"><div class="dropdown"><a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"><i class="fas fa-user-circle me-1"></i><span id="username"></span></a><ul class="dropdown-menu dropdown-menu-end" id="userDropdownMenu"></ul></div></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<div class="container mt-4">
+    <div class="d-flex justify-content-between align-items-center mb-4"><h2><i class="bi bi-calendar-check"></i> Đơn đặt phòng của tôi</h2></div>
+    <div id="alertMessage"></div>
+    <div class="row mb-3">
+        <div class="col-md-4"><select class="form-select" id="statusFilter"><option value="">Tất cả trạng thái</option><option value="Pending">Chờ xác nhận</option><option value="Confirmed">Đã xác nhận</option><option value="Waiting Payment">Chờ thanh toán</option><option value="Cancelled">Đã hủy</option><option value="Completed">Hoàn thành</option></select></div>
+        <div class="col-md-4"><input type="date" class="form-control" id="dateFilter"></div>
+    </div>
+    <div id="bookingsList"></div>
+    <div id="emptyState" class="text-center py-5" style="display:none">
+        <i class="bi bi-calendar-x display-1 text-muted"></i><h4 class="mt-3">Chưa có đặt phòng nào</h4>
+        <a href="/hotels.html" class="btn btn-primary mt-2"><i class="bi bi-search"></i> Tìm khách sạn</a>
+    </div>
+</div>
+
+<!-- Modal Chi tiết -->
+<div class="modal fade" id="bookingDetailModal" tabindex="-1">
+    <div class="modal-dialog modal-lg"><div class="modal-content">
+        <div class="modal-header"><h5 class="modal-title">Chi tiết đặt phòng</h5><button type="button" class="btn-close" data-bs-dismiss="modal"></button></div>
+        <div class="modal-body" id="bookingDetailContent"></div>
+        <div class="modal-footer">
+            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Đóng</button>
+            <button type="button" class="btn btn-warning" id="editBookingBtn" style="display:none" onclick="editBooking()"><i class="bi bi-pencil"></i> Sửa</button>
+            <button type="button" class="btn btn-success" id="paymentBtn" style="display:none" onclick="showPaymentModal()"><i class="bi bi-credit-card"></i> Thanh toán</button>
+            <button type="button" class="btn btn-danger" id="cancelBookingBtn" style="display:none" onclick="cancelBooking()"><i class="bi bi-x-circle"></i> Hủy đặt phòng</button>
+        </div>
+    </div></div>
+</div>
+
+<!-- Modal Sửa -->
+<div class="modal fade" id="editBookingModal" tabindex="-1">
+    <div class="modal-dialog"><div class="modal-content">
+        <div class="modal-header"><h5 class="modal-title">Sửa đặt phòng</h5><button type="button" class="btn-close" data-bs-dismiss="modal"></button></div>
+        <div class="modal-body"><form id="editBookingForm">
+            <div class="mb-3"><label class="form-label">Ngày nhận phòng</label><input type="date" class="form-control" id="editCheckInDate" required></div>
+            <div class="mb-3"><label class="form-label">Ngày trả phòng</label><input type="date" class="form-control" id="editCheckOutDate" required></div>
+            <div class="alert alert-info"><i class="bi bi-info-circle"></i> Chỉ có thể sửa khi còn ở trạng thái "Chờ xác nhận"</div>
+        </form></div>
+        <div class="modal-footer"><button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Hủy</button><button type="button" class="btn btn-primary" onclick="saveBookingChanges()"><i class="bi bi-check"></i> Lưu</button></div>
+    </div></div>
+</div>
+
+<!-- Modal Thanh toán -->
+<div class="modal fade" id="paymentModal" tabindex="-1">
+    <div class="modal-dialog"><div class="modal-content">
+        <div class="modal-header"><h5 class="modal-title"><i class="bi bi-credit-card"></i> Thanh toán đặt phòng</h5><button type="button" class="btn-close" data-bs-dismiss="modal"></button></div>
+        <div class="modal-body">
+            <div id="paymentInfo" class="mb-3"></div>
+            <form id="paymentForm">
+                <div class="mb-3"><label class="form-label">Số tiền thanh toán (VNĐ)</label><input type="number" class="form-control" id="paymentAmount" min="1000" step="1000" required></div>
+                <div class="mb-3"><label class="form-label">Phương thức thanh toán</label>
+                    <select class="form-select" id="paymentMethod" required><option value="">Chọn phương thức</option><option value="Cash">Tiền mặt</option><option value="Credit Card">Thẻ tín dụng</option><option value="Bank Transfer">Chuyển khoản ngân hàng</option><option value="E-Wallet">Ví điện tử</option></select>
+                </div>
+            </form>
+        </div>
+        <div class="modal-footer"><button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Hủy</button><button type="button" class="btn btn-success" onclick="submitPayment()"><i class="bi bi-check-circle"></i> Xác nhận thanh toán</button></div>
+    </div></div>
+</div>
+
+<footer class="bg-dark text-white py-4 mt-5"><div class="container text-center"><p class="mb-0">&copy; 2025 Hotel Booking.</p></div></footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="/assets/js/utils.js"></script>
+<script src="/assets/js/auth.js"></script>
+<script src="/assets/js/my-bookings.js"></script>
+</body>
+</html>

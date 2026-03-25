@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "HotelBooking.API\\HotelBooking.API.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "HotelBooking.Web\\HotelBooking.Web.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

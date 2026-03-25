@@ -1,0 +1,88 @@
+@{
+    ViewData["Title"] = "Đặt phòng";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+<div class="container mt-5 pt-4">
+    <div id="alertContainer"></div>
+    <div class="row">
+        <div class="col-lg-8">
+            <div class="card">
+                <div class="card-header"><h4><i class="bi bi-calendar-plus"></i> Thông tin đặt phòng</h4></div>
+                <div class="card-body">
+                    <div class="mb-4 p-3 bg-light rounded">
+                        <h5 class="mb-2">Thông tin khách sạn</h5>
+                        <h6 id="hotelName" class="text-primary">Đang tải...</h6>
+                        <p id="hotelAddress" class="text-muted mb-0">Đang tải...</p>
+                    </div>
+                    <div class="mb-4 p-3 bg-light rounded">
+                        <h5 class="mb-2">Thông tin phòng</h5>
+                        <div class="row">
+                            <div class="col-md-6">
+                                <p><strong>Loại phòng:</strong> <span id="roomTypeName">Đang tải...</span></p>
+                                <p><strong>Sức chứa:</strong> <span id="roomCapacity">Đang tải...</span></p>
+                            </div>
+                            <div class="col-md-6">
+                                <p><strong>Giá/đêm:</strong> <span id="roomPrice" class="text-success">Đang tải...</span></p>
+                            </div>
+                        </div>
+                    </div>
+                    <form id="bookingForm">
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <label for="checkInDate" class="form-label"><i class="bi bi-calendar-date"></i> Ngày nhận phòng</label>
+                                <input type="date" class="form-control" id="checkInDate" required />
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label for="checkOutDate" class="form-label"><i class="bi bi-calendar-date"></i> Ngày trả phòng</label>
+                                <input type="date" class="form-control" id="checkOutDate" required />
+                            </div>
+                        </div>
+                        <div class="d-grid">
+                            <button type="submit" class="btn btn-primary btn-lg">
+                                <i class="bi bi-check-circle"></i> Xác nhận đặt phòng
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+        <div class="col-lg-4">
+            <div class="card">
+                <div class="card-header"><h5><i class="bi bi-receipt"></i> Tóm tắt đặt phòng</h5></div>
+                <div class="card-body">
+                    <div class="d-flex justify-content-between mb-2">
+                        <span>Số đêm:</span><span id="numberOfNights">0</span>
+                    </div>
+                    <div class="d-flex justify-content-between mb-2">
+                        <span>Giá phòng/đêm:</span><span id="roomPrice2">-</span>
+                    </div>
+                    <hr />
+                    <div class="d-flex justify-content-between fw-bold">
+                        <span>Tổng cộng:</span><span id="totalPrice" class="text-success">0 VNĐ</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="successModal" tabindex="-1">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header bg-success text-white">
+                <h5 class="modal-title"><i class="bi bi-check-circle"></i> Đặt phòng thành công!</h5>
+            </div>
+            <div class="modal-body text-center">
+                <p class="mt-3">Thông tin đặt phòng đã được ghi nhận.</p>
+                <p><strong>Mã đặt phòng:</strong> <span id="bookingCode"></span></p>
+            </div>
+            <div class="modal-footer">
+                <a asp-controller="Booking" asp-action="MyBookings" class="btn btn-success">Xem đặt phòng của tôi</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script src="~/js/booking.js" asp-append-version="true"></script>
+}
